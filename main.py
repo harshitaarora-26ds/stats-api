@@ -7,7 +7,7 @@ from starlette.middleware.base import BaseHTTPMiddleware
 from starlette.middleware.cors import CORSMiddleware
 
 ALLOWED_ORIGIN = "https://dash-r5v0py.example.com"
-EMAIL = "harshita.arora@getvisitapp.com"
+EMAIL = "26ds1000040@ds.study.iitm.ac.in"
 
 app = FastAPI()
 
